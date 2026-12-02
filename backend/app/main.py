@@ -56,6 +56,22 @@ app.add_middleware(
 )
 
 
+@app.api_route("/", methods=["GET", "HEAD"])
+def root() -> dict[str, Any]:
+    """Root endpoint returning API status and available endpoints."""
+    return {
+        "status": "ok",
+        "service": "CapriScan AI — Goat Mastitis Classification API",
+        "version": "2.0.0",
+        "endpoints": {
+            "health": "/api/health",
+            "modes": "/api/modes",
+            "predict": "/api/predict",
+            "docs": "/docs",
+        },
+    }
+
+
 @app.get("/api/modes")
 def list_modes() -> dict[str, Any]:
     """List available classification modes and their loaded model status."""
