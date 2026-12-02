@@ -70,4 +70,3 @@ Open `http://localhost:5173/clinical` (Healthy vs Clinical Mastitis) or `http://
   - **Framework Preset:** `Vite` (Build Command: `npm run build`, Output Directory: `dist`)
   - **Environment Variable:** `VITE_API_BASE_URL=https://capriscan-mastitis-api.onrender.com`
 - `frontend/vercel.json` handles SPA routing so `/clinical` and `/subclinical` work directly and on page refresh.
-

@@ -8,7 +8,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Any
 
-from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Query, Response, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
 from .config import (
@@ -70,6 +70,12 @@ def root() -> dict[str, Any]:
             "docs": "/docs",
         },
     }
+
+
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon() -> Response:
+    """Avoid 404 noise in logs when browsers request /favicon.ico."""
+    return Response(status_code=204)
 
 
 @app.get("/api/modes")
