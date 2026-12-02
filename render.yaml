@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: capriscan-mastitis-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: DINO_BACKBONE
+        value: auto

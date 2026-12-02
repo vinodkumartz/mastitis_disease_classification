@@ -1,0 +1,81 @@
+# Python & Virtual Environments
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.Python
+
+# Frontend / Node / Vercel
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+build/
+.vercel/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Temporary Model Uploads & Backups
+backend/models/.upload_tmp*
+backend/models/.backup_mlp*
+backend/models/**/.upload_tmp*
+backend/models/**/.backup_mlp*
+
+# Cache, Logs & OS Files
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.Python
+
+# Frontend / Node / Vercel
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+build/
+.vercel/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Temporary Model Uploads & Backups
+backend/models/.upload_tmp*
+backend/models/.backup_mlp*
+backend/models/**/.upload_tmp*
+backend/models/**/.backup_mlp*
+
+# Cache, Logs & OS Files
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
