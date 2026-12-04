@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { FileUp, Loader2, Microscope, RefreshCw } from "lucide-react";
+import icarLogo from "../ICAR-logo.png";
 import {
   fetchHealth,
   predictImages,
@@ -281,6 +282,22 @@ export default function App() {
 
   return (
     <div className="app-shell">
+      <div className="icar-header">
+        <div className="icar-header-inner">
+          <div className="icar-logo-wrap">
+            <img
+              src={icarLogo}
+              alt="ICAR Logo"
+              className="icar-logo"
+            />
+          </div>
+          <div className="icar-title-wrap">
+            <h2>Indian Council of Agricultural Research (ICAR), New Delhi</h2>
+          </div>
+          <div className="icar-spacer" aria-hidden="true" />
+        </div>
+      </div>
+
       <header className="topbar">
         <div className="topbar-inner">
           <div className="brand">
